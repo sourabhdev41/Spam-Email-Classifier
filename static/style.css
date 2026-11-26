@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3f5f8;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.page {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 55px 20px 25px;
+}
+.panel {
+    background: #ffffff;
+    padding: 36px;
+    border: 1px solid #e4e8ef;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(20, 35, 60, 0.07);
+}
+.top-label {
+    color: #315fc5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+h1 { margin: 12px 0 8px; font-size: 32px; }
+.intro { color: #657087; line-height: 1.6; margin-bottom: 28px; }
+label { display: block; font-weight: bold; margin-bottom: 9px; }
+textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 170px;
+    padding: 14px;
+    border: 1px solid #cfd6e2;
+    border-radius: 8px;
+    font: inherit;
+    line-height: 1.5;
+    outline: none;
+}
+textarea:focus { border-color: #315fc5; box-shadow: 0 0 0 3px rgba(49,95,197,.12); }
+button {
+    margin-top: 16px;
+    width: 100%;
+    border: 0;
+    border-radius: 8px;
+    padding: 14px;
+    color: white;
+    background: #2456bd;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover { background: #19469f; }
+.result, .message {
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 9px;
+}
+.result-title { font-size: 20px; font-weight: bold; }
+.result p { margin: 8px 0; }
+.spam { background: #fff0f0; border: 1px solid #f3c2c2; color: #a32222; }
+.genuine { background: #ecf8f0; border: 1px solid #bce3c9; color: #176b38; }
+.confidence { margin-top: 12px; font-size: 13px; font-weight: bold; }
+.error { background: #fff5df; color: #805500; border: 1px solid #f0d99e; }
+.note { margin-top: 24px; color: #697386; font-size: 13px; line-height: 1.6; }
+footer { text-align: center; color: #8790a0; font-size: 12px; padding: 22px 0; }
+@media (max-width: 600px) {
+    .page { padding: 20px 12px; }
+    .panel { padding: 23px 18px; }
+    h1 { font-size: 27px; }
+}
